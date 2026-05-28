@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this benchmark in your research, please cite the accompanying paper."
+title: "Selective QA over Conflicting Multi-Source Personal Memory: A Diagnostic Testbed and Method Comparison"
+abstract: "Diagnostic evaluation framework for selective question-answering over multi-source personal memory with controlled per-source distortions."
+authors:
+  - given-names: "Tiancheng"
+    family-names: "Yang"
+    email: "t77yang@uwaterloo.ca"
+    affiliation: "University of Waterloo"
+  - given-names: "Matthias"
+    family-names: "Schonlau"
+    email: "schonlau@uwaterloo.ca"
+    affiliation: "University of Waterloo"
+  - given-names: "Ilia"
+    family-names: "Sucholutsky"
+    email: "is3060@nyu.edu"
+    affiliation: "New York University"
+license: Apache-2.0
+type: software
+repository-code: "https://github.com/TianchengY/multisource-membench"
+keywords:
+  - benchmark
+  - selective question answering
+  - multi-source fusion
+  - personal memory
+  - LLM evaluation
+preferred-citation:
+  type: generic
+  title: "Selective QA over Conflicting Multi-Source Personal Memory: A Diagnostic Testbed and Method Comparison"
+  authors:
+    - given-names: "Tiancheng"
+      family-names: "Yang"
+    - given-names: "Matthias"
+      family-names: "Schonlau"
+    - given-names: "Ilia"
+      family-names: "Sucholutsky"
+  year: 2026
+  url: "https://github.com/TianchengY/multisource-membench"

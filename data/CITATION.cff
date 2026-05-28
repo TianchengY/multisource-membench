@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the accompanying paper."
+title: "Multi-Source Memory Benchmark (Selective QA Diagnostic Testbed)"
+abstract: >
+  A diagnostic testbed for selective question-answering (ANSWER /
+  abstain) over conflicting multi-source personal memory. Each
+  persona has five evidence streams projected from a single latent
+  event table with known, controlled per-source distortions, allowing
+  methods to be measured against a deterministic latent ground truth
+  rather than against any single source. 4 seeds x 480 personas x 18
+  questions = 34,560 instances spanning 8 reasoning types. The
+  accompanying paper compares baselines, structured fusion methods,
+  and frontier LLMs.
+type: dataset
+license: CC-BY-4.0
+version: "0.1.0"
+date-released: "2026-05-01"
+url: "https://huggingface.co/datasets/ytc1997/multisource-membench"
+keywords:
+  - selective question answering
+  - personal memory
+  - multi-source aggregation
+  - synthetic benchmark
+  - LLM evaluation
+  - conflict resolution
+authors:
+  - family-names: "Yang"
+    given-names: "Tiancheng"
+    email: "t77yang@uwaterloo.ca"
+    affiliation: "University of Waterloo"
+  - family-names: "Schonlau"
+    given-names: "Matthias"
+    email: "schonlau@uwaterloo.ca"
+    affiliation: "University of Waterloo"
+  - family-names: "Sucholutsky"
+    given-names: "Ilia"
+    email: "is3060@nyu.edu"
+    affiliation: "New York University"
+preferred-citation:
+  type: generic
+  title: "Selective QA over Conflicting Multi-Source Personal Memory: A Diagnostic Testbed and Method Comparison"
+  authors:
+    - family-names: "Yang"
+      given-names: "Tiancheng"
+    - family-names: "Schonlau"
+      given-names: "Matthias"
+    - family-names: "Sucholutsky"
+      given-names: "Ilia"
+  year: 2026
+  notes: >
+    Public release for the Multi-Source Memory Benchmark.
