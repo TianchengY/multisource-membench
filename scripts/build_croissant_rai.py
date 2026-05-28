@@ -25,9 +25,9 @@ from pathlib import Path
 DEFAULT_REPO_ID = "ytc1997/multisource-membench"
 DEFAULT_ARCHIVE_PATH = "archives/multisource-memory-benchmark-data-v0.1.0.zip"
 DEFAULT_ARCHIVE_SHA256 = (
-    "7f1260b1ab6456f46935fa5de582be143a68e19ce6ae5266382b5ee85123a299"
+    "7b0f9df70e7b743d191fc55a73e7ea0530f5b56e122ae5ba4a0740e6eded41d3"
 )
-DEFAULT_ARCHIVE_SIZE_BYTES = 37692022
+DEFAULT_ARCHIVE_SIZE_BYTES = 38040923
 
 
 def _load_json(path_or_url: str) -> dict:

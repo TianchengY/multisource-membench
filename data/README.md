@@ -61,7 +61,7 @@ pip install huggingface_hub
 # (Clone it with:
 #   git clone https://github.com/TianchengY/multisource-membench.git
 #   cd multisource-membench)
-python data/fetch_benchmark.py            # downloads a ~36 MB ZIP; expands to ~410 MB
+python data/fetch_benchmark.py            # downloads a ~38 MB ZIP; expands to ~410 MB
 make smoke                                # fast byte-equivalence check (~30 s)
 ```
 

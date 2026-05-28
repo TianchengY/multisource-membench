@@ -57,6 +57,7 @@ from pathlib import Path
 # Subdirectories under --data-root to upload, in order. Each maps to the
 # same name at the HF repo root.
 DATA_SUBDIRS: tuple[str, ...] = (
+    "archives",
     "benchmark",
     "extracted_atoms",
     "method_outputs",

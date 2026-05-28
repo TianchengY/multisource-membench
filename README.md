@@ -30,7 +30,7 @@ Each step can also be invoked individually:
 
 ```bash
 make install      # pip install with the api/dev/hf extras  (~30 s)
-make fetch        # download release ZIP from Hugging Face  (~1-3 min; ~36 MB, expands to ~410 MB)
+make fetch        # download release ZIP from Hugging Face  (~1-3 min; ~38 MB, expands to ~410 MB)
 make smoke        # end-to-end smoke test                   (~30 s)
 make reproduce    # reproduce all 23 paper tables           (~40-60 min)
 ```
